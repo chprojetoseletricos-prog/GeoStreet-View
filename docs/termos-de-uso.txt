@@ -1,0 +1,24 @@
+﻿TERMOS DE USO | GEOSTREET VIEW
+CH Projetos
+
+Leia os termos antes de instalar. Você pode cancelar a instalação se não concordar.
+
+1. Licença de uso
+A CH Projetos concede uma licença gratuita e não exclusiva para instalar e usar o GeoStreet View para fins pessoais, educacionais ou profissionais. A instalação do View dispensa conta, chave de ativação e assinatura. Os direitos sobre o programa e suas marcas permanecem com seus respectivos titulares. Componentes de terceiros seguem suas próprias licenças.
+
+2. Arquivos e projetos
+O View abre arquivos GSTP em modo somente leitura. As abas KML e KMZ permitem criar e editar itens e salvar os resultados em outro arquivo. Use arquivos que você esteja autorizado a acessar e compartilhar. Você é responsável pelas permissões de uso dos projetos que abre ou repassa. A criação e a edição de projetos GSTP pertencem ao fluxo do GeoStreet Processor Pro.
+
+3. Mapas e conexão
+A visualização do projeto funciona localmente. Ao exibir o mapa, inclusive na tela inicial, o programa solicita imagens ao Google com as coordenadas dos blocos visíveis e informações de rede necessárias à requisição, como o endereço IP. Os arquivos de projeto são abertos localmente. A opção Street View abre o navegador com as coordenadas do ponto escolhido. Os mapas estão sujeitos às condições, à cobertura e à disponibilidade do provedor.
+
+Termos do Google Maps
+https://www.google.com/help/terms_maps/
+
+4. Uso técnico e direitos do usuário
+Use a visualização como apoio à consulta. Antes de tomar decisões de engenharia, confira as informações nas fontes originais e nos documentos técnicos aplicáveis. Estes termos preservam os direitos e as garantias assegurados pela legislação aplicável.
+
+5. Contato
+Informações e contato da CH Projetos em https://geostreetprocessor.com.
+
+Ao selecionar "Aceito o contrato", você concorda com estes termos de uso.
