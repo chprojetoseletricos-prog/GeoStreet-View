@@ -1,5 +1,9 @@
 # GeoStreet View
 
+<p align="center">
+  <img src="assets/geostreet-view-logo.png" alt="GeoStreet View" width="600">
+</p>
+
 Visualizador geoespacial gratuito da CH Projetos para Windows. Abra projetos GeoStreet em 3D, trabalhe com camadas KML e KMZ em um globo e importe dados georreferenciados para consultar, medir e apresentar.
 
 **[Baixar para Windows](https://github.com/chprojetoseletricos-prog/GeoStreet-View/releases/latest)** · [Guia rápido](docs/guia-rapido.md) · [Site oficial](https://geostreetprocessor.com/geostreet-view)
